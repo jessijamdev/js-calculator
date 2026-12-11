@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addition and Subtraction Calculator</title>
+    <style>
+        body {
+            background-color: lightgray;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .box {
+            background-color: black;
+            color: white;
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 2px solid gray;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 250px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 110px;
+            padding: 10px;
+            font-size: 16px;
+            background-color: orange;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        h2 {
+            background-color: white;
+            color: black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Calculator</h1>
+
+        <h2 id="result">Result = 0</h2>
+
+        <input type="number" id="num1" placeholder="First number">
+        <br><br>
+
+        <input type="number" id="num2" placeholder="Second number">
+        <br><br>
+
+        <button onclick="addNumbers()">Add</button>
+        <button onclick="subtractNumbers()">Subtract</button>
+    </div>
+
+    <script>
+        function addNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            let sum = a + b;
+            document.getElementById("result").innerHTML = "Result = " + sum;
+        }
+
+        function subtractNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+            let diff = a - b;
+            document.getElementById("result").innerHTML = "Result = " + diff;
+        }
+    </script>
+
+</body>
+</html>
